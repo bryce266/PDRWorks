@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Tinnin;Mark;;;
+FN:Mark Tinnin
+ORG:PdrWorks Hail and Dent
+TEL;TYPE=CELL,VOICE:+1-469-600-3161
+TEL;TYPE=WORK,VOICE:+1-214-250-2330
+EMAIL;TYPE=INTERNET:mtinninconsulting@gmail.com
+URL:https://pdrworkshailanddent.com
+ADR;TYPE=WORK:;;4620 US-377\, Building 10;Krugerville;TX;76227;USA
+END:VCARD

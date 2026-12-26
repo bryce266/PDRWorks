@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0D10">
+<title>Mark Tinnin | PdrWorks Hail and Dent</title>
+<meta name="description" content="Mark Tinnin with PdrWorks Hail and Dent in Krugerville, TX. Paintless dent repair, hail damage, door dings. Call or text (469) 600-3161.">
+<link rel="icon" href="assets/logo-white.png">
+<link rel="apple-touch-icon" href="assets/logo-white.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mark Tinnin | PdrWorks Hail and Dent">
+<meta property="og:description" content="Paintless dent repair &amp; hail damage in Krugerville / DFW. Call or text Mark at (469) 600-3161 for a free, no-obligation inspection.">
+<meta property="og:image" content="https://bryce266.github.io/PDRWorks/assets/og-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:ArchivoBlack;src:url("assets/ArchivoBlack-Regular.ttf");font-display:swap}
+@font-face{font-family:Poppins;src:url("assets/Poppins-Regular.ttf");font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url("assets/Poppins-Medium.ttf");font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url("assets/Poppins-SemiBold.ttf");font-weight:600;font-display:swap}
+@font-face{font-family:Poppins;src:url("assets/Poppins-Bold.ttf");font-weight:700;font-display:swap}
+:root{--ink:#0B0D10;--panel:#11151B;--panel2:#161B22;--cyan:#40C1F1;--blue:#016ADB;--line:rgba(255,255,255,.09);--muted:#A7AFB9;--soft:#D5DAE0}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:#050608}
+body{font-family:Poppins,system-ui,-apple-system,sans-serif;color:#fff;background:#050608;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.card{position:relative;max-width:440px;margin:0 auto;background:var(--ink);overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.05),0 30px 80px rgba(0,0,0,.6)}
+@media (min-width:480px){.card{margin:28px auto;border-radius:28px}}
+
+/* HERO */
+.hero{position:relative;padding:30px 24px 0;text-align:center;background:
+  radial-gradient(ellipse 120% 70% at 50% -10%, rgba(1,106,219,.55), transparent 62%),
+  radial-gradient(ellipse 70% 40% at 85% 30%, rgba(64,193,241,.16), transparent 70%),
+  linear-gradient(180deg,#0A1626 0%, #0B0D10 78%);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(180deg,#000,transparent 75%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 75%)}
+.hero>*{position:relative}
+.logo{width:236px;height:auto;display:block;margin:0 auto}
+.svc{margin-top:16px;font-weight:600;font-size:clamp(10.5px,3.05vw,12.5px);letter-spacing:clamp(1.4px,0.6vw,2.6px);white-space:nowrap;color:var(--soft);text-transform:uppercase}
+.svc i{font-style:normal;color:var(--cyan);padding:0 7px}
+.hook{margin-top:14px;font-family:ArchivoBlack;font-size:clamp(25px,7.2vw,31px);line-height:1.02;letter-spacing:.3px;text-transform:uppercase}
+.hook .hl{display:inline-block;margin-top:8px;background:var(--cyan);color:var(--ink);padding:7px 18px 6px;transform:skewX(-8deg)}
+.hook .hl span{display:inline-block;transform:skewX(8deg);font-size:clamp(15px,4.3vw,18.5px);letter-spacing:.3px;white-space:nowrap}
+.photo{position:relative;margin:18px -24px 0;height:372px}
+.photo .glow{position:absolute;left:50%;top:46%;width:380px;height:330px;transform:translate(-50%,-50%);background:radial-gradient(closest-side, rgba(1,106,219,.55), rgba(64,193,241,.12) 60%, transparent 75%)}
+.photo img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:440px;max-width:none;height:auto;
+  -webkit-mask-image:linear-gradient(180deg,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,#000 86%,transparent 100%)}
+.photo .fade{position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(180deg,rgba(11,13,16,0),var(--ink))}
+
+/* CONTACT */
+.contact{position:relative;padding:6px 22px 26px;text-align:center;background:var(--ink)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:12px;letter-spacing:3.2px;color:var(--cyan);text-transform:uppercase}
+.eyebrow:before,.eyebrow:after{content:"";width:26px;height:2px;background:var(--cyan);opacity:.8}
+.name{font-family:ArchivoBlack;font-size:clamp(38px,10.2vw,44px);line-height:1;margin-top:8px;letter-spacing:.2px}
+.with{margin-top:8px;font-weight:500;font-size:14px;color:var(--muted)}
+.with b{color:#fff;font-weight:600}
+.bignum{display:block;margin-top:14px;font-family:ArchivoBlack;font-size:clamp(34px,9.3vw,40px);letter-spacing:1px;color:#fff;line-height:1}
+.bignum span{color:var(--cyan)}
+.free{margin-top:8px;font-weight:600;font-size:13.5px;color:var(--cyan)}
+
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:56px;border-radius:14px;font-weight:700;font-size:17px;border:1.5px solid transparent;transition:transform .12s ease}
+.btn:active{transform:scale(.98)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.call{background:var(--cyan);color:var(--ink);box-shadow:0 8px 26px rgba(64,193,241,.28)}
+.btn.text{background:transparent;color:#fff;border-color:var(--cyan)}
+.btn.ghost{background:var(--panel2);color:#fff;border-color:var(--line);font-size:15.5px;min-height:52px}
+.btn.save{grid-column:1 / -1;background:#fff;color:var(--ink);min-height:56px}
+.hint{margin-top:12px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.hint a{color:var(--soft);text-decoration:underline;text-underline-offset:2px}
+.saved{margin-top:8px;font-size:12.5px;color:var(--cyan);min-height:0}
+.saved:empty{display:none}
+
+/* DETAILS */
+.details{margin:4px 22px 0;border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;padding:14px 16px;border-top:1px solid var(--line);text-align:left}
+.row:first-child{border-top:0}
+.row .ic{width:40px;height:40px;border-radius:12px;background:rgba(64,193,241,.12);display:flex;align-items:center;justify-content:center;flex:none;color:var(--cyan)}
+.row .ic svg{width:20px;height:20px}
+.row .k{display:block;font-weight:600;font-size:11px;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase}
+.row .v{display:block;font-weight:600;font-size:15.5px;color:#fff;margin-top:2px;line-height:1.35}
+.row .go{margin-left:auto;color:var(--muted);flex:none}
+.row .go svg{width:18px;height:18px}
+
+/* SECTIONS */
+.sec{padding:34px 22px 0}
+.sec h2{font-family:ArchivoBlack;font-size:22px;letter-spacing:1px;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.sec h2:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--cyan),transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;background:rgba(1,106,219,.22);border:1px solid rgba(64,193,241,.35);font-weight:600;font-size:14.5px}
+.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cyan)}
+.why{list-style:none;margin-top:16px;display:grid;gap:14px}
+.why li{display:flex;gap:13px;align-items:flex-start}
+.why .ck{width:26px;height:26px;border-radius:50%;background:var(--cyan);color:var(--ink);display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.why .ck svg{width:15px;height:15px}
+.why p{font-size:14.5px;line-height:1.5;color:var(--soft)}
+.why b{color:#fff;font-weight:600}
+
+footer{margin-top:36px;padding:26px 22px 30px;text-align:center;border-top:1px solid var(--line);background:linear-gradient(180deg,var(--ink),#080A0D)}
+footer img{width:170px;height:auto;opacity:.95}
+footer p{margin-top:12px;font-size:13px;color:var(--muted);line-height:1.6}
+footer a.web{display:inline-block;margin-top:6px;font-weight:700;color:var(--cyan);font-size:15px}
+.sticky{display:none}
+
+.qr-sec{text-align:center}
+.qr-box{display:inline-block;background:#fff;padding:12px;border-radius:18px;border:2px solid #40C1F1;box-shadow:0 8px 24px rgba(0,0,0,.35);margin-top:4px}
+.qr-box img{display:block;width:190px;height:190px;image-rendering:pixelated}
+.qr-cap{margin:10px 0 0;font-size:13px;color:#9fb0c3}
+</style>
+</head>
+<body>
+<main class="card">
+  <section class="hero">
+    <img class="logo" src="assets/logo-white.svg" alt="PdrWorks Hail and Dent">
+    <div class="svc">Paintless Dent Repair <i>&bull;</i> Hail Damage</div>
+    <div class="hook">Dents. Dings. Hail.<br><span class="hl"><span>Gone. Like it never happened.</span></span></div>
+    <div class="photo">
+      <div class="glow"></div>
+      <img src="assets/mark-gunner.png" alt="Mark Tinnin holding his French bulldog Gunner, wearing a PdrWorks hoodie">
+      <div class="fade"></div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="eyebrow">Your contact</div>
+    <h1 class="name">Mark Tinnin</h1>
+    <div class="with">with <b>PdrWorks Hail and Dent</b> &middot; Krugerville, TX</div>
+    <a class="bignum" href="tel:+14696003161">(469) <span>600-3161</span></a>
+    <div class="free">Call or text Mark for a free, no-obligation inspection</div>
+
+    <div class="actions">
+      <a class="btn call" href="tel:+14696003161"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call Mark</a>
+      <a class="btn text" href="sms:+14696003161"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2z"/></svg>Text Mark</a>
+      <a class="btn ghost" href="mailto:mtinninconsulting@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+      <a class="btn ghost" href="https://pdrworkshailanddent.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Website</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=4620+US-377+Building+10+Krugerville+TX+76227" target="_blank" rel="noopener" style="grid-column:1/-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Directions to the shop</a>
+      <a class="btn save" id="saveContact" href="Mark-Tinnin-PdrWorks.vcf" type="text/vcard" download="Mark-Tinnin-PdrWorks.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save Contact to Phone</a>
+    </div>
+    <p class="hint">Texting didn&rsquo;t open? Text Mark at <a href="sms:+14696003161">(469) 600-3161</a>.</p>
+    <p class="saved" id="savedNote" aria-live="polite"></p>
+  </section>
+
+  <section class="details" aria-label="Contact details">
+    <a class="row" href="mailto:mtinninconsulting@gmail.com">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+      <span><span class="k">Email Mark</span><span class="v">mtinninconsulting@gmail.com</span></span>
+    </a>
+    <a class="row" href="tel:+12142502330">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span>
+      <span><span class="k">PdrWorks shop line</span><span class="v">(214) 250-2330</span></span>
+    </a>
+    <a class="row" href="https://www.google.com/maps/search/?api=1&amp;query=4620+US-377+Building+10+Krugerville+TX+76227" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+      <span><span class="k">Shop address</span><span class="v">4620 US-377, Building 10<br>Krugerville, TX 76227</span></span>
+    </a>
+    <a class="row" href="https://pdrworkshailanddent.com" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+      <span><span class="k">Website</span><span class="v">pdrworkshailanddent.com</span></span>
+    </a>
+  </section>
+
+  <section class="sec">
+    <h2>What we fix</h2>
+    <div class="chips">
+      <span class="chip">Hail Damage Repair</span>
+      <span class="chip">Paintless Dent Repair</span>
+      <span class="chip">Door Dings &amp; Dents</span>
+      <span class="chip">Insurance Claim Help</span>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Why PdrWorks</h2>
+    <ul class="why">
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><p><b>Free, no-obligation inspection.</b> We&rsquo;ll look over your vehicle and give you straight answers before you decide.</p></li>
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><p><b>Your factory finish stays.</b> Paintless repair reshapes the metal from behind the panel, so there&rsquo;s no sanding, filler, or repainting.</p></li>
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><p><b>Lifetime warranty</b> on our repairs.</p></li>
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><p><b>Free pickup &amp; delivery</b> and <b>rental assistance</b>.</p></li>
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><p><b>Serving the DFW Metroplex</b> from our shop in Krugerville.</p></li>
+    </ul>
+  </section>
+
+  <section class="sec qr-sec" aria-label="Share by QR code">
+    <h2>Scan to share Mark&rsquo;s card</h2>
+    <div class="qr-box">
+      <img src="assets/mark-qr.png" alt="QR code for Mark Tinnin's PdrWorks digital business card">
+    </div>
+    <p class="qr-cap">Point any phone camera here to open this card &amp; save Mark&rsquo;s contact.</p>
+  </section>
+
+  <footer>
+    <img src="assets/logo-white.svg" alt="PdrWorks Hail and Dent">
+    <p>4620 US-377, Building 10, Krugerville, TX 76227<br>Shop: (214) 250-2330</p>
+    <a class="web" href="https://pdrworkshailanddent.com" target="_blank" rel="noopener">pdrworkshailanddent.com</a>
+  </footer>
+</main>
+<script>
+document.getElementById('saveContact').addEventListener('click', function () {
+  document.getElementById('savedNote').textContent = 'Opening contact card for Mark Tinnin...';
+});
+</script>
+</body>
+</html>
