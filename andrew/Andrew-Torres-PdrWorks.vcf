@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Torres;Andrew;;;
+FN:Andrew Torres
+ORG:PdrWorks Hail and Dent
+TITLE:Dent Fixer
+TEL;TYPE=CELL,VOICE:+1-214-317-0403
+TEL;TYPE=WORK,VOICE:+1-214-250-2330
+URL:https://pdrworkshailanddent.com
+ADR;TYPE=WORK:;;4620 US-377\, Building 10;Krugerville;TX;76227;USA
+NOTE:Paintless Dent Repair. Digital card: https://bryce266.github.io/PDRWorks/andrew/
+END:VCARD
